@@ -1,0 +1,11 @@
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\AntiXrayMining.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\command\AntiXrayCommand.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\config\ConfigManager.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\listener\BlockListener.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\listener\ChunkListener.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\listener\PlayerListener.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\model\OreData.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\model\PlayerOreCache.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\packet\ChunkPacketHandler.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\service\OreRevealService.java
+C:\Users\hughgyrty5k\Desktop\anti-xray-mining\src\main\java\dev\nxxyasi\antixraymining\service\OreRevealTask.java

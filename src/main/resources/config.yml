@@ -1,0 +1,49 @@
+# AntiXrayMining Configuration
+# Author: nxxyasi
+
+# Distance in blocks at which ores become visible
+# Players must be within this distance to see real ore textures
+reveal-distance: 4
+
+# How often to check player positions (in ticks, 20 ticks = 1 second)
+# Lower values = smoother reveal but more server load
+check-interval: 5
+
+# Block to disguise ores as (what players see from far away)
+# Options: STONE, DEEPSLATE, NETHERRACK, END_STONE
+disguise-block: STONE
+
+# Which ores to hide
+# Set to false to disable hiding for specific ores
+hidden-ores:
+  DIAMOND_ORE: true
+  DEEPSLATE_DIAMOND_ORE: true
+  EMERALD_ORE: true
+  DEEPSLATE_EMERALD_ORE: true
+  GOLD_ORE: true
+  DEEPSLATE_GOLD_ORE: true
+  IRON_ORE: true
+  DEEPSLATE_IRON_ORE: true
+  COAL_ORE: true
+  DEEPSLATE_COAL_ORE: true
+  COPPER_ORE: true
+  DEEPSLATE_COPPER_ORE: true
+  LAPIS_ORE: true
+  DEEPSLATE_LAPIS_ORE: true
+  REDSTONE_ORE: true
+  DEEPSLATE_REDSTONE_ORE: true
+  NETHER_GOLD_ORE: true
+  NETHER_QUARTZ_ORE: true
+  ANCIENT_DEBRIS: true
+
+# Worlds where the plugin is active
+# Leave empty to enable in all worlds
+enabled-worlds: []
+
+# Debug mode - logs ore reveals to console
+debug: false
+
+# Messages (supports MiniMessage format)
+messages:
+  reload: "<green>AntiXrayMining config reloaded!"
+  no-permission: "<red>You don't have permission to do that!"

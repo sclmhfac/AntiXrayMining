@@ -1,0 +1,12 @@
+name: AntiXrayMining
+version: '${project.version}'
+main: dev.nxxyasi.antixraymining.AntiXrayMining
+api-version: '1.21.10'
+description: "Anti-Xray plugin that reveals ores only when players approach - cheaters can't see ores from distance"
+author: nxxyasi
+website: https://github.com/nxxyasi
+
+permissions:
+  antixraymining.admin:
+    description: Access to admin commands
+    default: op

@@ -1,0 +1,12 @@
+dev\nxxyasi\antixraymining\service\OreRevealTask.class
+dev\nxxyasi\antixraymining\model\PlayerOreCache.class
+dev\nxxyasi\antixraymining\packet\ChunkPacketHandler.class
+dev\nxxyasi\antixraymining\model\OreData.class
+dev\nxxyasi\antixraymining\listener\BlockListener.class
+dev\nxxyasi\antixraymining\config\ConfigManager.class
+dev\nxxyasi\antixraymining\packet\ChunkPacketHandler$BlockChangeData.class
+dev\nxxyasi\antixraymining\service\OreRevealService.class
+dev\nxxyasi\antixraymining\command\AntiXrayCommand.class
+dev\nxxyasi\antixraymining\listener\ChunkListener.class
+dev\nxxyasi\antixraymining\listener\PlayerListener.class
+dev\nxxyasi\antixraymining\AntiXrayMining.class
